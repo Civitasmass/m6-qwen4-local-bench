@@ -13,7 +13,7 @@ Maintained by [@coldtrace_](https://x.com/coldtrace_).
 
 ## Benchmark 1: 36K Context KV-Cache Quantization (`f16` vs `q8_0` vs `q4_0`)
 
-Because `Qwen4-35B-A3B` is a hybrid architecture (40 Gated DeltaNet recurrent layers + 10 full K+V attention layers + 10 K-only layers), the **entire `36,864`-token `f16` KV cache + `f32` recurrent state is only `963.1 MiB` (`< 1 GiB`)**. Quantizing KV to `q8_0` saves just **`421.9 MiB` (`1.3%` of 32 GB RAM)** and slowed `Q2_K_S` 20K prefill from `530.7` to `430.5 tok/s`.
+Because `Qwen4-35B-A3B` is a hybrid architecture (`40` total layers: `30` Gated DeltaNet recurrent layers and only `10` attention layers with KV cache), the **entire `36,864`-token `f16` KV cache + `f32` recurrent state is only `963.1 MiB` (`0.94 GiB`)**. Quantizing KV to `q8_0` saves just **`421.9 MiB` (`1.3%` of 32 GB RAM)** and slowed `Q2_K_S` 20.1K prefill from `530.7` to `430.5 tok/s` (`Q3_K_S`: `495.6` to `471.6 tok/s`).
 
 | Quant (`ctx=36864`) | KV Type | KV + RS Buffer | 20.1K pp | 20.1K tg | 30.8K pp | 30.8K tg | 28.3K 3-Needle | Python Eval | Exact Match vs `f16` |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
