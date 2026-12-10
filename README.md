@@ -7,7 +7,31 @@ Maintained by [@coldtrace_](https://x.com/coldtrace_).
 ## Protocol
 - Server: `llama-server` `/v1/chat/completions` with model Jinja template, `temperature=0`, `top_k=1`, `cache_prompt=false`, `--cache-reuse 0`, `--reasoning-budget 0`, `-fa on`, `-ot token_embd.weight=CPU,per_layer_token_embd=CPU`
 - Timing: 1 warmup call followed by **median of 3 fresh distinct prompts** per length (`unique_4gram_ratio` recorded on every run to prevent repetition-loop inflation)
-- Models: `kaitchup/Qwen4-35B-A3B-dondon-GGUF` (`IQ2_XXS`, `Q2_K_S`, `Q3_K_S`) + `Qwen4-35B-A3B-engram-IQ4_NL` (`11.52 GB` CPU mmap) + Qwen `1207` MTP head (`mtp-Qwen4-35B-A3B-Q8_0.gguf`, `K=3`)
+- Models:
+  - `unsloth/Qwen4-35B-A3B-GGUF` Dynamic 2.0 (`UD-IQ2_XXS`, `UD-IQ2_S`, `UD-IQ3_S`, each paired with its `10.73 GB` `00002-of-00002` PLE shard)
+  - `kaitchup/Qwen4-35B-A3B-dondon-GGUF` (`IQ2_XXS`, `Q2_K_S`, `Q3_K_S`) + `Qwen4-35B-A3B-engram-IQ4_NL` (`11.52 GB` CPU mmap) + Qwen `1207` MTP head (`mtp-Qwen4-35B-A3B-Q8_0.gguf`, `K=3`)
+
+---
+
+## Latest: Unsloth Dynamic 2.0 vs Kaitchup `dondon` — 6-Model, 15-Task Showdown (`ctx=24576`)
+
+Size-matched head-to-head across 3 disk-footprint tiers (`~21 GB`, `~25 GB`, `~29 GB` total including PLE/engram shard) on **15 deterministic executable tasks** (`0` subjective LLM-as-judge: `10` algorithmic/systems Python tasks incl. AST-enforced no-`eval` parser & no-`csv` RFC 4180 parser, `3` structured JSON/SQLite/log tasks, `2` long-context `18K` 3-needle & `16K` 95-module bug-hunt tasks). All `90/90` `(model, task)` completions terminated cleanly with `finish_reason="stop"` (`max_tokens=3072` on Python tasks, `0` truncations).
+
+| Model (`ctx=24576`, `temp=0`) | Total Disk | `MTL0` / `CPU` MiB | 1.4K tg | 18.2K tg | Swapouts | Python (`/10`) | Struct (`/3`) | LongCtx (`/2`) | **Total (`/15`)** |
+| :--- | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: | :---: |
+| `dondon IQ2_XXS` | `20.52 GB` | `7,607 / 11,957` | **45.1 t/s** | **35.6 t/s** | `138,176` | `3/10` | `1/3` | `2/2` | `6/15` |
+| `Unsloth UD-IQ2_XXS` | `23.40 GB` | `10,579 / 11,259` | 27.9 t/s | 26.2 t/s | `168,099` | `5/10` | `1/3` | `2/2` | `8/15` |
+| `dondon Q2_K_S` | `24.52 GB` | `11,418 / 11,957` | 35.3 t/s | 34.2 t/s | `264,936` | `5/10` | `1/3` | `2/2` | `8/15` |
+| **`Unsloth UD-IQ2_S`** | **`25.54 GB`** | `12,623 / 11,259` | 38.5 t/s | 31.7 t/s | `423,246` | **`7/10`** | **`3/3`** | **`2/2`** | **`12/15`** |
+| `dondon Q3_K_S` | `28.53 GB` | `15,238 / 11,957` | 33.9 t/s | 26.0 t/s | `1,211,158` | **`7/10`** | `1/3` | `2/2` | `10/15` |
+| `Unsloth UD-IQ3_S` | `29.81 GB` | `16,634 / 11,320` | 30.5 t/s | 35.3 t/s | `813,369` | **`7/10`** | `1/3` | `2/2` | `10/15` |
+
+Key takeaways:
+- **`Unsloth UD-IQ2_S` (`25.54 GB`) beat both larger 3-bit quants at `12/15`** — matching their `7/10` Python pass rate (including SemVer ranges and the AST-enforced no-`eval` recursive-descent parser) while being the **only** model of all 6 to pass `3/3` structured tasks (`RFC 6902` JSON Patch `~01 -> t~1` pointer unescaping + exact `total_bytes_2xx = 3892` log sum with `--reasoning-budget 0`).
+- **3-bit quants tied `10/15` (`7/10`, `1/3`, `2/2`) while hitting the 32 GB swap cliff**: `dondon Q3_K_S` (`28.53 GB`) matched `Unsloth UD-IQ3_S` (`29.81 GB`) at `1.28 GB` less disk and was the **only** quant of all 6 to pass `t10_diff_patch_apply` (unified diff hunk applicator), while both 3-bit builds drove `813K–1.21M` macOS swapouts (`2–3x` higher than `UD-IQ2_S`).
+- **Long-context retrieval stayed `2/2` (`100%`) across all 6 quants**, including `20.52 GB` `dondon IQ2_XXS`, on both `18K` 3-needle retrieval and `16K` 95-module inverted-lease-expiry bug hunting.
+
+Raw data: [`results/m6_unsloth_vs_dondon_v2.json`](results/m6_unsloth_vs_dondon_v2.json) | Harness: [`scripts/bench_m6_unsloth_vs_dondon.py`](scripts/bench_m6_unsloth_vs_dondon.py)
 
 ---
 
@@ -44,6 +68,7 @@ Raw data: [`results/m6_qwen4_bench_v2.json`](results/m6_qwen4_bench_v2.json)
 ## Reproduce Locally
 
 ```bash
+python3 scripts/bench_m6_unsloth_vs_dondon.py
 python3 scripts/bench_m6_kv_quant.py
 python3 scripts/bench_m6_qwen4.py
 ```

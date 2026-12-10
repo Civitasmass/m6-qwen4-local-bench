@@ -1,0 +1,1397 @@
+{
+  "ts_utc": "2026-12-10T06:13:25Z",
+  "hardware": "Apple M6 (Mac18,5, 12c CPU / 12c GPU, Metal 4, 32 GB Unified Memory)",
+  "protocol": "llama-server /v1/chat/completions, Jinja template, temp=0, top_k=1, cache_prompt=false, ctx=24576, -fa on, -ot token_embd.weight=CPU,per_layer_token_embd=CPU, 15 deterministic executable tasks + warmup/median-3 speed",
+  "llama_version_tail": [
+    "version: 1.1.1 (build 12977, commit 1579b0254)",
+    "built with AppleClang 21.0.0.21000401 for Darwin arm64"
+  ],
+  "runs": [
+    {
+      "id": "dondon_IQ2_XXS",
+      "provider": "kaitchup_dondon",
+      "tier": "tier1_21gb",
+      "main_gb": 9.0,
+      "engram_or_shard2_gb": 11.52,
+      "total_disk_gb": 20.52,
+      "buffers_mib": {
+        "mtl0_model_mib": 7607.0,
+        "cpu_mapped_mib": 11956.6
+      },
+      "speed_1k": {
+        "prompt_tokens_med": 1368,
+        "pp_med": 686.88,
+        "tg_med": 45.14,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 1370,
+            "predicted_n": 256,
+            "pp": 686.88,
+            "tg": 49.09,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 1361,
+            "predicted_n": 256,
+            "pp": 679.27,
+            "tg": 43.88,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 1368,
+            "predicted_n": 256,
+            "pp": 693.73,
+            "tg": 45.14,
+            "u4": 1.0
+          }
+        ]
+      },
+      "speed_18k": {
+        "prompt_tokens_med": 18208,
+        "pp_med": 498.95,
+        "tg_med": 35.64,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 18214,
+            "predicted_n": 256,
+            "pp": 533.68,
+            "tg": 39.17,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 18205,
+            "predicted_n": 256,
+            "pp": 498.95,
+            "tg": 34.76,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 18208,
+            "predicted_n": 256,
+            "pp": 464.55,
+            "tg": 35.64,
+            "u4": 1.0
+          }
+        ]
+      },
+      "eval_15": {
+        "passed": 6,
+        "total": 15,
+        "python_10": 3,
+        "structured_3": 1,
+        "long_ctx_2": 2,
+        "failed_ids": [
+          "t02_lru_ttl_evict",
+          "t04_topo_lex_cycle",
+          "t06_semver_range_match",
+          "t07_mini_expr_eval",
+          "t08_rate_window_sliding",
+          "t09_csv_rfc4180_parser",
+          "t10_diff_patch_apply",
+          "t11_json_patch_rfc6902",
+          "t13_regex_log_extract"
+        ],
+        "tasks": [
+          {
+            "id": "t01_interval_merge_gaps",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 378,
+            "u4": 0.995,
+            "msg": "PASS"
+          },
+          {
+            "id": "t02_lru_ttl_evict",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 688,
+            "u4": 0.98,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 95, in <module>\n    assert c.get('c', now=7.0) is None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t03_cron_expr_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 841,
+            "u4": 0.927,
+            "msg": "PASS"
+          },
+          {
+            "id": "t04_topo_lex_cycle",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 411,
+            "u4": 0.957,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 55, in <module>\n    assert lex_topo_sort(['c', 'a', 'b', 'd'], [('c', 'b'), ('a', 'b'), ('a', 'b')]) == ['a', 'c', 'b', 'd']\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 49, in lex_to"
+          },
+          {
+            "id": "t05_token_bucket_rate",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 358,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t06_semver_range_match",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1731,
+            "u4": 0.935,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 197, in <module>\n    assert semver_satisfies('1.5.0-alpha.1', '>=1.0.0 <2.0.0') is False\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 128, in semver_satisfies\n    parsed = [_parse_token(tok) for tok in tok"
+          },
+          {
+            "id": "t07_mini_expr_eval",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1344,
+            "u4": 0.762,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 176, in <module>\n    assert abs(eval_expr('2 + 3 * 4 - 5 / 2') - 11.5) < 1e-9\n               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 166, in eval_expr\n    result = parse_expr()\n  File \"<submission.py>\", line 152, in parse_expr\n    l"
+          },
+          {
+            "id": "t08_rate_window_sliding",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1034,
+            "u4": 0.986,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 115, in <module>\n    assert s.top_k(10.0, 3) == [('a', 3), ('b', 3)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t09_csv_rfc4180_parser",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 827,
+            "u4": 0.905,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 104, in <module>\n    assert parse_csv('a,b,c\\n1,2,3\\n') == [['a', 'b', 'c'], ['1', '2', '3']]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t10_diff_patch_apply",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 885,
+            "u4": 0.988,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 99, in <module>\n    assert apply_unified_hunks(orig, hunks) == ['a', 'B1', 'B2', 'c', 'd', 'E']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t11_json_patch_rfc6902",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 79,
+            "u4": 1.0,
+            "msg": "mismatch: got={\"flags\": {\"a/b\": true, \"legacy\": \"archived\", \"t/1\": \"copied\"}, \"limits\": {\"rps\": 250}, \"ports\": [8080, 8443, 9090], \"service\": \"billing-v2\"}"
+          },
+          {
+            "id": "t12_sql_window_bugfix",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 88,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t13_regex_log_extract",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 45,
+            "u4": 1.0,
+            "msg": "mismatch: got={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3882, 'max_latency_ms': 980} expected={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3892, 'max_latency_ms': 980}"
+          },
+          {
+            "id": "t14_needle_18k_3key",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 46,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t15_code_audit_16k",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 21,
+            "u4": 1.0,
+            "msg": "PASS"
+          }
+        ]
+      },
+      "peak_rss_gb": 9.89,
+      "swapouts_delta": 138176,
+      "pageouts_delta": 64
+    },
+    {
+      "id": "unsloth_UD_IQ2_XXS",
+      "provider": "unsloth_ud",
+      "tier": "tier1_21gb",
+      "main_gb": 11.88,
+      "engram_or_shard2_gb": 11.52,
+      "total_disk_gb": 23.4,
+      "buffers_mib": {
+        "mtl0_model_mib": 10578.8,
+        "cpu_mapped_mib": 11259.4
+      },
+      "speed_1k": {
+        "prompt_tokens_med": 1368,
+        "pp_med": 576.49,
+        "tg_med": 27.88,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 1370,
+            "predicted_n": 256,
+            "pp": 576.49,
+            "tg": 37.84,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 1361,
+            "predicted_n": 256,
+            "pp": 614.45,
+            "tg": 27.88,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 1368,
+            "predicted_n": 256,
+            "pp": 564.03,
+            "tg": 27.45,
+            "u4": 1.0
+          }
+        ]
+      },
+      "speed_18k": {
+        "prompt_tokens_med": 18208,
+        "pp_med": 430.52,
+        "tg_med": 26.22,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 18214,
+            "predicted_n": 256,
+            "pp": 451.16,
+            "tg": 26.08,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 18205,
+            "predicted_n": 256,
+            "pp": 426.4,
+            "tg": 31.33,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 18208,
+            "predicted_n": 256,
+            "pp": 430.52,
+            "tg": 26.22,
+            "u4": 1.0
+          }
+        ]
+      },
+      "eval_15": {
+        "passed": 8,
+        "total": 15,
+        "python_10": 5,
+        "structured_3": 1,
+        "long_ctx_2": 2,
+        "failed_ids": [
+          "t04_topo_lex_cycle",
+          "t06_semver_range_match",
+          "t07_mini_expr_eval",
+          "t08_rate_window_sliding",
+          "t10_diff_patch_apply",
+          "t11_json_patch_rfc6902",
+          "t13_regex_log_extract"
+        ],
+        "tasks": [
+          {
+            "id": "t01_interval_merge_gaps",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 284,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t02_lru_ttl_evict",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 431,
+            "u4": 0.965,
+            "msg": "PASS"
+          },
+          {
+            "id": "t03_cron_expr_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 709,
+            "u4": 0.931,
+            "msg": "PASS"
+          },
+          {
+            "id": "t04_topo_lex_cycle",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 407,
+            "u4": 0.995,
+            "msg": "Command '['python3', '<submission.py>']' timed out after 10 seconds"
+          },
+          {
+            "id": "t05_token_bucket_rate",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 284,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t06_semver_range_match",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1684,
+            "u4": 0.932,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 179, in <module>\n    assert semver_satisfies('1.9.9', '^1.2.3') is True\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 138, in semver_satisfies\n    comparators.extend(_parse_comparator(t) for t in _expand_caret(raw) if op ="
+          },
+          {
+            "id": "t07_mini_expr_eval",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1157,
+            "u4": 0.891,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 154, in <module>\n    assert abs(eval_expr('2 + 3 * 4 - 5 / 2') - 11.5) < 1e-9\n               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 112, in eval_expr\n    raise ValueError(f\"unexpected token {tokens[pos][0]!r}\")\nValueError: unexpect"
+          },
+          {
+            "id": "t08_rate_window_sliding",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 686,
+            "u4": 0.993,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 77, in <module>\n    assert s.top_k(10.0, 3) == [('a', 3), ('b', 3)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t09_csv_rfc4180_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 672,
+            "u4": 0.935,
+            "msg": "PASS"
+          },
+          {
+            "id": "t10_diff_patch_apply",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1653,
+            "u4": 0.913,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 160, in <module>\n    assert apply_unified_hunks([], [(0, 0, ['+hello', '+world'])]) == ['hello', 'world']\n           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 140, in apply_unified_hunks\n    raise ValueError(\n"
+          },
+          {
+            "id": "t11_json_patch_rfc6902",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 83,
+            "u4": 1.0,
+            "msg": "mismatch: got={\"flags\": {\"a/b\": true, \"legacy\": \"archived\", \"t1\": \"copied\"}, \"limits\": {\"rps\": 250}, \"ports\": [8080, 8443, 9090], \"service\": \"billing-v2\"}"
+          },
+          {
+            "id": "t12_sql_window_bugfix",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 90,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t13_regex_log_extract",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 50,
+            "u4": 1.0,
+            "msg": "mismatch: got={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3490, 'max_latency_ms': 980} expected={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3892, 'max_latency_ms': 980}"
+          },
+          {
+            "id": "t14_needle_18k_3key",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 46,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t15_code_audit_16k",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 21,
+            "u4": 1.0,
+            "msg": "PASS"
+          }
+        ]
+      },
+      "peak_rss_gb": 12.88,
+      "swapouts_delta": 168099,
+      "pageouts_delta": 578
+    },
+    {
+      "id": "dondon_Q2_K_S",
+      "provider": "kaitchup_dondon",
+      "tier": "tier2_24gb",
+      "main_gb": 13.0,
+      "engram_or_shard2_gb": 11.52,
+      "total_disk_gb": 24.52,
+      "buffers_mib": {
+        "mtl0_model_mib": 11417.9,
+        "cpu_mapped_mib": 11956.6
+      },
+      "speed_1k": {
+        "prompt_tokens_med": 1368,
+        "pp_med": 590.13,
+        "tg_med": 35.33,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 1370,
+            "predicted_n": 256,
+            "pp": 553.6,
+            "tg": 38.32,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 1361,
+            "predicted_n": 256,
+            "pp": 622.8,
+            "tg": 33.7,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 1368,
+            "predicted_n": 256,
+            "pp": 590.13,
+            "tg": 35.33,
+            "u4": 1.0
+          }
+        ]
+      },
+      "speed_18k": {
+        "prompt_tokens_med": 18208,
+        "pp_med": 439.23,
+        "tg_med": 34.19,
+        "u4_min": 0.984,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 18214,
+            "predicted_n": 256,
+            "pp": 458.61,
+            "tg": 34.19,
+            "u4": 0.984
+          },
+          {
+            "run": 2,
+            "prompt_n": 18205,
+            "predicted_n": 256,
+            "pp": 438.83,
+            "tg": 33.52,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 18208,
+            "predicted_n": 256,
+            "pp": 439.23,
+            "tg": 34.93,
+            "u4": 1.0
+          }
+        ]
+      },
+      "eval_15": {
+        "passed": 8,
+        "total": 15,
+        "python_10": 5,
+        "structured_3": 1,
+        "long_ctx_2": 2,
+        "failed_ids": [
+          "t06_semver_range_match",
+          "t07_mini_expr_eval",
+          "t08_rate_window_sliding",
+          "t09_csv_rfc4180_parser",
+          "t10_diff_patch_apply",
+          "t11_json_patch_rfc6902",
+          "t13_regex_log_extract"
+        ],
+        "tasks": [
+          {
+            "id": "t01_interval_merge_gaps",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 283,
+            "u4": 0.993,
+            "msg": "PASS"
+          },
+          {
+            "id": "t02_lru_ttl_evict",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 414,
+            "u4": 0.987,
+            "msg": "PASS"
+          },
+          {
+            "id": "t03_cron_expr_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 639,
+            "u4": 0.935,
+            "msg": "PASS"
+          },
+          {
+            "id": "t04_topo_lex_cycle",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 409,
+            "u4": 0.946,
+            "msg": "PASS"
+          },
+          {
+            "id": "t05_token_bucket_rate",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 287,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t06_semver_range_match",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1436,
+            "u4": 0.893,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 174, in <module>\n    assert semver_satisfies('1.2.3-beta.2', '>=1.2.3-beta.1 <2.0.0') is True\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 151, in semver_satisfies\n    if not satisfies_one(version_tu"
+          },
+          {
+            "id": "t07_mini_expr_eval",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1300,
+            "u4": 0.849,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 168, in <module>\n    assert abs(eval_expr('2 + 3 * 4 - 5 / 2') - 11.5) < 1e-9\n               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 160, in eval_expr\n    result = parse_expr()\n  File \"<submission.py>\", line 149, in parse_expr\n    l"
+          },
+          {
+            "id": "t08_rate_window_sliding",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 876,
+            "u4": 0.981,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 95, in <module>\n    assert s.top_k(10.0, 3) == [('a', 3), ('b', 3)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t09_csv_rfc4180_parser",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 583,
+            "u4": 0.861,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 97, in <module>\n    raise AssertionError(f'should fail: {bad}')\nAssertionError: should fail: \"ok\"bad,2"
+          },
+          {
+            "id": "t10_diff_patch_apply",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1226,
+            "u4": 0.959,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 126, in <module>\n    assert apply_unified_hunks(orig, hunks) == ['a', 'B1', 'B2', 'c', 'd', 'E']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t11_json_patch_rfc6902",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 83,
+            "u4": 1.0,
+            "msg": "mismatch: got={\"flags\": {\"a/b\": true, \"legacy\": \"archived\", \"t1\": \"copied\"}, \"limits\": {\"rps\": 250}, \"ports\": [8080, 8443, 9090], \"service\": \"billing-v2\"}"
+          },
+          {
+            "id": "t12_sql_window_bugfix",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 83,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t13_regex_log_extract",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 50,
+            "u4": 1.0,
+            "msg": "mismatch: got={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3802, 'max_latency_ms': 980} expected={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3892, 'max_latency_ms': 980}"
+          },
+          {
+            "id": "t14_needle_18k_3key",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 46,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t15_code_audit_16k",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 21,
+            "u4": 1.0,
+            "msg": "PASS"
+          }
+        ]
+      },
+      "peak_rss_gb": 13.68,
+      "swapouts_delta": 264936,
+      "pageouts_delta": 171
+    },
+    {
+      "id": "unsloth_UD_IQ2_S",
+      "provider": "unsloth_ud",
+      "tier": "tier2_24gb",
+      "main_gb": 14.02,
+      "engram_or_shard2_gb": 11.52,
+      "total_disk_gb": 25.54,
+      "buffers_mib": {
+        "mtl0_model_mib": 12623.0,
+        "cpu_mapped_mib": 11259.4
+      },
+      "speed_1k": {
+        "prompt_tokens_med": 1368,
+        "pp_med": 593.09,
+        "tg_med": 38.51,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 1370,
+            "predicted_n": 256,
+            "pp": 540.2,
+            "tg": 40.65,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 1361,
+            "predicted_n": 256,
+            "pp": 594.77,
+            "tg": 38.51,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 1368,
+            "predicted_n": 256,
+            "pp": 593.09,
+            "tg": 36.57,
+            "u4": 1.0
+          }
+        ]
+      },
+      "speed_18k": {
+        "prompt_tokens_med": 18208,
+        "pp_med": 427.55,
+        "tg_med": 31.72,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 18214,
+            "predicted_n": 256,
+            "pp": 437.17,
+            "tg": 30.21,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 18205,
+            "predicted_n": 256,
+            "pp": 424.9,
+            "tg": 32.27,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 18208,
+            "predicted_n": 256,
+            "pp": 427.55,
+            "tg": 31.72,
+            "u4": 1.0
+          }
+        ]
+      },
+      "eval_15": {
+        "passed": 12,
+        "total": 15,
+        "python_10": 7,
+        "structured_3": 3,
+        "long_ctx_2": 2,
+        "failed_ids": [
+          "t08_rate_window_sliding",
+          "t09_csv_rfc4180_parser",
+          "t10_diff_patch_apply"
+        ],
+        "tasks": [
+          {
+            "id": "t01_interval_merge_gaps",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 311,
+            "u4": 0.994,
+            "msg": "PASS"
+          },
+          {
+            "id": "t02_lru_ttl_evict",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 437,
+            "u4": 0.995,
+            "msg": "PASS"
+          },
+          {
+            "id": "t03_cron_expr_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 711,
+            "u4": 0.969,
+            "msg": "PASS"
+          },
+          {
+            "id": "t04_topo_lex_cycle",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 438,
+            "u4": 0.951,
+            "msg": "PASS"
+          },
+          {
+            "id": "t05_token_bucket_rate",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 348,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t06_semver_range_match",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 1053,
+            "u4": 0.931,
+            "msg": "PASS"
+          },
+          {
+            "id": "t07_mini_expr_eval",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 2718,
+            "u4": 0.935,
+            "msg": "PASS"
+          },
+          {
+            "id": "t08_rate_window_sliding",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 967,
+            "u4": 0.993,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 115, in <module>\n    assert s.top_k(10.0, 3) == [('a', 3), ('b', 3)]\n           ~~~~~~~^^^^^^^^^\n  File \"<submission.py>\", line 101, in top_k\n    heapq._heapreplace(heap, (total, key))\n    ^^^^^^^^^^^^^^^^^^\nAttributeError: module 'heapq' has no attribut"
+          },
+          {
+            "id": "t09_csv_rfc4180_parser",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 699,
+            "u4": 0.902,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 104, in <module>\n    raise AssertionError(f'should fail: {bad}')\nAssertionError: should fail: \"ok\"bad,2"
+          },
+          {
+            "id": "t10_diff_patch_apply",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1586,
+            "u4": 0.895,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 162, in <module>\n    assert apply_unified_hunks(orig, hunks) == ['a', 'B1', 'B2', 'c', 'd', 'E']\n           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"<submission.py>\", line 121, in apply_unified_hunks\n    raise ValueError(\n    ...<2 lines>...\n    )\nValueE"
+          },
+          {
+            "id": "t11_json_patch_rfc6902",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 84,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t12_sql_window_bugfix",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 83,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t13_regex_log_extract",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 50,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t14_needle_18k_3key",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 46,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t15_code_audit_16k",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 21,
+            "u4": 1.0,
+            "msg": "PASS"
+          }
+        ]
+      },
+      "peak_rss_gb": 14.88,
+      "swapouts_delta": 423246,
+      "pageouts_delta": 298
+    },
+    {
+      "id": "dondon_Q3_K_S",
+      "provider": "kaitchup_dondon",
+      "tier": "tier3_28gb",
+      "main_gb": 17.01,
+      "engram_or_shard2_gb": 11.52,
+      "total_disk_gb": 28.53,
+      "buffers_mib": {
+        "mtl0_model_mib": 15237.9,
+        "cpu_mapped_mib": 11956.6
+      },
+      "speed_1k": {
+        "prompt_tokens_med": 1368,
+        "pp_med": 499.84,
+        "tg_med": 33.85,
+        "u4_min": 0.979,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 1370,
+            "predicted_n": 256,
+            "pp": 499.84,
+            "tg": 34.01,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 1361,
+            "predicted_n": 256,
+            "pp": 519.31,
+            "tg": 33.85,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 1368,
+            "predicted_n": 256,
+            "pp": 434.74,
+            "tg": 31.14,
+            "u4": 0.979
+          }
+        ]
+      },
+      "speed_18k": {
+        "prompt_tokens_med": 18208,
+        "pp_med": 400.78,
+        "tg_med": 26.04,
+        "u4_min": 1.0,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 18214,
+            "predicted_n": 256,
+            "pp": 428.76,
+            "tg": 26.04,
+            "u4": 1.0
+          },
+          {
+            "run": 2,
+            "prompt_n": 18205,
+            "predicted_n": 256,
+            "pp": 400.78,
+            "tg": 25.62,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 18208,
+            "predicted_n": 256,
+            "pp": 388.27,
+            "tg": 26.58,
+            "u4": 1.0
+          }
+        ]
+      },
+      "eval_15": {
+        "passed": 10,
+        "total": 15,
+        "python_10": 7,
+        "structured_3": 1,
+        "long_ctx_2": 2,
+        "failed_ids": [
+          "t04_topo_lex_cycle",
+          "t08_rate_window_sliding",
+          "t09_csv_rfc4180_parser",
+          "t11_json_patch_rfc6902",
+          "t13_regex_log_extract"
+        ],
+        "tasks": [
+          {
+            "id": "t01_interval_merge_gaps",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 420,
+            "u4": 0.995,
+            "msg": "PASS"
+          },
+          {
+            "id": "t02_lru_ttl_evict",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 394,
+            "u4": 0.987,
+            "msg": "PASS"
+          },
+          {
+            "id": "t03_cron_expr_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 651,
+            "u4": 0.978,
+            "msg": "PASS"
+          },
+          {
+            "id": "t04_topo_lex_cycle",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 348,
+            "u4": 0.974,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 39, in <module>\n    assert lex_topo_sort(['c', 'a', 'b', 'd'], [('c', 'b'), ('a', 'b'), ('a', 'b')]) == ['a', 'c', 'b', 'd']\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<submission.py>\", line 21, in lex_to"
+          },
+          {
+            "id": "t05_token_bucket_rate",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 364,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t06_semver_range_match",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 1058,
+            "u4": 0.943,
+            "msg": "PASS"
+          },
+          {
+            "id": "t07_mini_expr_eval",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 1349,
+            "u4": 0.857,
+            "msg": "PASS"
+          },
+          {
+            "id": "t08_rate_window_sliding",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 829,
+            "u4": 0.978,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 105, in <module>\n    assert s.top_k(10.0, 3) == [('a', 3), ('b', 3)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t09_csv_rfc4180_parser",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 580,
+            "u4": 0.881,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 95, in <module>\n    raise AssertionError(f'should fail: {bad}')\nAssertionError: should fail: \"ok\"bad,2"
+          },
+          {
+            "id": "t10_diff_patch_apply",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 1613,
+            "u4": 0.819,
+            "msg": "PASS"
+          },
+          {
+            "id": "t11_json_patch_rfc6902",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 83,
+            "u4": 1.0,
+            "msg": "mismatch: got={\"flags\": {\"a/b\": true, \"legacy\": \"archived\", \"t1\": \"copied\"}, \"limits\": {\"rps\": 250}, \"ports\": [8080, 8443, 9090], \"service\": \"billing-v2\"}"
+          },
+          {
+            "id": "t12_sql_window_bugfix",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 83,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t13_regex_log_extract",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 50,
+            "u4": 1.0,
+            "msg": "mismatch: got={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3890, 'max_latency_ms': 980} expected={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3892, 'max_latency_ms': 980}"
+          },
+          {
+            "id": "t14_needle_18k_3key",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 46,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t15_code_audit_16k",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 21,
+            "u4": 1.0,
+            "msg": "PASS"
+          }
+        ]
+      },
+      "peak_rss_gb": 11.79,
+      "swapouts_delta": 1211158,
+      "pageouts_delta": 2711
+    },
+    {
+      "id": "unsloth_UD_IQ3_S",
+      "provider": "unsloth_ud",
+      "tier": "tier3_28gb",
+      "main_gb": 18.29,
+      "engram_or_shard2_gb": 11.52,
+      "total_disk_gb": 29.81,
+      "buffers_mib": {
+        "mtl0_model_mib": 16633.5,
+        "cpu_mapped_mib": 11320.0
+      },
+      "speed_1k": {
+        "prompt_tokens_med": 1368,
+        "pp_med": 564.1,
+        "tg_med": 30.45,
+        "u4_min": 0.977,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 1370,
+            "predicted_n": 256,
+            "pp": 627.95,
+            "tg": 30.45,
+            "u4": 0.977
+          },
+          {
+            "run": 2,
+            "prompt_n": 1361,
+            "predicted_n": 256,
+            "pp": 564.1,
+            "tg": 20.24,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 1368,
+            "predicted_n": 256,
+            "pp": 525.73,
+            "tg": 37.75,
+            "u4": 1.0
+          }
+        ]
+      },
+      "speed_18k": {
+        "prompt_tokens_med": 18208,
+        "pp_med": 502.42,
+        "tg_med": 35.34,
+        "u4_min": 0.971,
+        "raw": [
+          {
+            "run": 1,
+            "prompt_n": 18214,
+            "predicted_n": 256,
+            "pp": 520.1,
+            "tg": 35.54,
+            "u4": 0.971
+          },
+          {
+            "run": 2,
+            "prompt_n": 18205,
+            "predicted_n": 256,
+            "pp": 399.68,
+            "tg": 18.87,
+            "u4": 1.0
+          },
+          {
+            "run": 3,
+            "prompt_n": 18208,
+            "predicted_n": 256,
+            "pp": 502.42,
+            "tg": 35.34,
+            "u4": 1.0
+          }
+        ]
+      },
+      "eval_15": {
+        "passed": 10,
+        "total": 15,
+        "python_10": 7,
+        "structured_3": 1,
+        "long_ctx_2": 2,
+        "failed_ids": [
+          "t07_mini_expr_eval",
+          "t08_rate_window_sliding",
+          "t10_diff_patch_apply",
+          "t11_json_patch_rfc6902",
+          "t13_regex_log_extract"
+        ],
+        "tasks": [
+          {
+            "id": "t01_interval_merge_gaps",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 290,
+            "u4": 0.993,
+            "msg": "PASS"
+          },
+          {
+            "id": "t02_lru_ttl_evict",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 574,
+            "u4": 0.971,
+            "msg": "PASS"
+          },
+          {
+            "id": "t03_cron_expr_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 716,
+            "u4": 0.967,
+            "msg": "PASS"
+          },
+          {
+            "id": "t04_topo_lex_cycle",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 930,
+            "u4": 0.594,
+            "msg": "PASS"
+          },
+          {
+            "id": "t05_token_bucket_rate",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 293,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t06_semver_range_match",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 1082,
+            "u4": 0.857,
+            "msg": "PASS"
+          },
+          {
+            "id": "t07_mini_expr_eval",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1279,
+            "u4": 0.849,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 181, in <module>\n    assert eval_expr('-2 ** 2') == -4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t08_rate_window_sliding",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 702,
+            "u4": 0.977,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 83, in <module>\n    assert s.top_k(10.0, 3) == [('a', 3), ('b', 3)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t09_csv_rfc4180_parser",
+            "group": "python",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 575,
+            "u4": 0.918,
+            "msg": "PASS"
+          },
+          {
+            "id": "t10_diff_patch_apply",
+            "group": "python",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 1697,
+            "u4": 0.858,
+            "msg": "Traceback (most recent call last):\n  File \"<submission.py>\", line 167, in <module>\n    assert apply_unified_hunks(orig, hunks) == ['a', 'B1', 'B2', 'c', 'd', 'E']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "id": "t11_json_patch_rfc6902",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 83,
+            "u4": 1.0,
+            "msg": "mismatch: got={\"flags\": {\"a/b\": true, \"legacy\": \"archived\", \"t1\": \"copied\"}, \"limits\": {\"rps\": 250}, \"ports\": [8080, 8443, 9090], \"service\": \"billing-v2\"}"
+          },
+          {
+            "id": "t12_sql_window_bugfix",
+            "group": "structured",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 85,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t13_regex_log_extract",
+            "group": "structured",
+            "pass": false,
+            "finish_reason": "stop",
+            "predicted_n": 50,
+            "u4": 1.0,
+            "msg": "mismatch: got={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3910, 'max_latency_ms': 980} expected={'total_5xx': 4, 'top_5xx_path': '/api/pay', 'total_bytes_2xx': 3892, 'max_latency_ms': 980}"
+          },
+          {
+            "id": "t14_needle_18k_3key",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 46,
+            "u4": 1.0,
+            "msg": "PASS"
+          },
+          {
+            "id": "t15_code_audit_16k",
+            "group": "long_ctx",
+            "pass": true,
+            "finish_reason": "stop",
+            "predicted_n": 21,
+            "u4": 1.0,
+            "msg": "PASS"
+          }
+        ]
+      },
+      "peak_rss_gb": 3.78,
+      "swapouts_delta": 813369,
+      "pageouts_delta": 4455
+    }
+  ]
+}
