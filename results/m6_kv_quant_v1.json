@@ -1,0 +1,1130 @@
+{
+  "ts_utc": "2026-12-10T02:19:17Z",
+  "hardware": "Apple M6 (Mac18,5, 12c CPU / 12c GPU, Metal 4, 32 GB Unified Memory)",
+  "protocol": "llama-server /v1/chat/completions, Jinja template, temp=0, cache_prompt=false, ctx=36864, -fa on, -ot token_embd.weight=CPU,per_layer_token_embd=CPU, warmup+median of 3 fresh runs",
+  "llama_version_tail": [
+    "version: 1.1.1 (build 12977, commit 1579b0254)",
+    "built with AppleClang 21.0.0.21000401 for Darwin arm64"
+  ],
+  "runs": [
+    {
+      "quant": "dondon_Q2_K_S",
+      "kv_type": "f16",
+      "model_file": "Qwen4-35B-A3B-dondon-Q2_K_S.gguf",
+      "model_gb": 13.0,
+      "ctx_size": 36864,
+      "rss_after_load_mb": 3087.2,
+      "mem_info": {
+        "kv_buf1_mib": 720.0,
+        "kv_buf2_mib": 180.0,
+        "kv_total_mib": 900.0,
+        "recurrent_state_mib": 63.09,
+        "ctx_total_mib": 963.09
+      },
+      "code_20k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20077,
+        "pred_tokens_med": 256,
+        "pp_med": 498.74,
+        "pp_min": 467.95,
+        "pp_max": 538.27,
+        "tg_med": 36.3,
+        "tg_min": 33.72,
+        "tg_max": 38.01,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "a8730f46d076",
+          "02e833139e36",
+          "5ce05873d0f8"
+        ]
+      },
+      "code_20k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 20080,
+          "predicted_n": 256,
+          "prompt_per_second": 538.27,
+          "predicted_per_second": 38.01,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "a8730f46d076bd851683822b5f975b8e149e0aafc04d892560c8115d1b2fee62"
+        },
+        {
+          "run": 2,
+          "prompt_n": 20073,
+          "predicted_n": 256,
+          "prompt_per_second": 498.74,
+          "predicted_per_second": 36.3,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "02e833139e362e366bd36f7967932d08d5a36172496884c4dbf24b0681c14069"
+        },
+        {
+          "run": 3,
+          "prompt_n": 20077,
+          "predicted_n": 256,
+          "prompt_per_second": 467.95,
+          "predicted_per_second": 33.72,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "5ce05873d0f82709d6bb9702dcff02a7f630eca8d7afab507a683bae9ec52f86"
+        }
+      ],
+      "code_31k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 30771,
+        "pred_tokens_med": 256,
+        "pp_med": 441.41,
+        "pp_min": 423.27,
+        "pp_max": 443.24,
+        "tg_med": 31.6,
+        "tg_min": 31.54,
+        "tg_max": 33.44,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "1c48b477dcd8",
+          "5e2ff152e118",
+          "922539c7e55a"
+        ]
+      },
+      "code_31k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 441.41,
+          "predicted_per_second": 31.6,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "1c48b477dcd8f8738928c32ed0021fbafa0c8de16244663828744248c255ce25"
+        },
+        {
+          "run": 2,
+          "prompt_n": 30764,
+          "predicted_n": 256,
+          "prompt_per_second": 443.24,
+          "predicted_per_second": 33.44,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "5e2ff152e118d2fee897b9c49509c57b3a147b71b48a4308e3229c3d5aa2645f"
+        },
+        {
+          "run": 3,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 423.27,
+          "predicted_per_second": 31.54,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "922539c7e55a18f010325640bf27d5d1d7e0d3b50f4f2932070c5091a0151249"
+        }
+      ],
+      "needle_30k": {
+        "prompt_tokens": 28270,
+        "found": 3,
+        "total": 3,
+        "hits": {
+          "NORTH_VAULT_TOKEN": true,
+          "CORE_ROUTER_KEY": true,
+          "SOUTH_BEACON_CODE": true
+        },
+        "response": "NORTH_VAULT_TOKEN=NV-8472-KILO\nCORE_ROUTER_KEY=CR-3195-MIRA\nSOUTH_BEACON_CODE=SB-6048-ZETA"
+      },
+      "coding_eval": {
+        "passed": 4,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "a100863cd2b3"
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "69452f596f26"
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "3aeb9f3e1d13"
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 45, in <module>\n    assert lex_topo_sort(['c', 'a', 'b', 'd'], [('c', 'b'), ('a', 'b'), ('a', 'b')]) == ['a', 'c', 'b', 'd']\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<tmp.py>\", li",
+            "code_sha256": "0fd001849ae6"
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "b9b242e1507b"
+          }
+        ]
+      },
+      "peak_rss_gb": 4.01,
+      "pageouts_delta": 376,
+      "swapouts_delta": 644636,
+      "parity_vs_f16": {
+        "code_20k_exact": "3/3",
+        "code_31k_exact": "3/3"
+      }
+    },
+    {
+      "quant": "dondon_Q2_K_S",
+      "kv_type": "q8_0",
+      "model_file": "Qwen4-35B-A3B-dondon-Q2_K_S.gguf",
+      "model_gb": 13.0,
+      "ctx_size": 36864,
+      "rss_after_load_mb": 13108.6,
+      "mem_info": {
+        "kv_buf1_mib": 382.5,
+        "kv_buf2_mib": 95.62,
+        "kv_total_mib": 478.12,
+        "recurrent_state_mib": 63.09,
+        "ctx_total_mib": 541.21
+      },
+      "code_20k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20077,
+        "pred_tokens_med": 256,
+        "pp_med": 430.51,
+        "pp_min": 406.26,
+        "pp_max": 444.35,
+        "tg_med": 32.37,
+        "tg_min": 30.42,
+        "tg_max": 35.37,
+        "uniq_4gram_min": 0.986,
+        "output_hashes": [
+          "4fb6e74a85f6",
+          "884702317468",
+          "d788bf3618cd"
+        ]
+      },
+      "code_20k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 20080,
+          "predicted_n": 256,
+          "prompt_per_second": 430.51,
+          "predicted_per_second": 32.37,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "4fb6e74a85f69ab53535c48736f5cb5ecf423edcb4eee1ceb580f84b453f24f9"
+        },
+        {
+          "run": 2,
+          "prompt_n": 20073,
+          "predicted_n": 256,
+          "prompt_per_second": 406.26,
+          "predicted_per_second": 30.42,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "8847023174683dcf61beb14b3a7a6aa1d34b30baf14f978465eb6ac909e1d9c8"
+        },
+        {
+          "run": 3,
+          "prompt_n": 20077,
+          "predicted_n": 256,
+          "prompt_per_second": 444.35,
+          "predicted_per_second": 35.37,
+          "unique_4gram_ratio": 0.986,
+          "output_sha256": "d788bf3618cdf8c6b6a5931c1e1298dec1637227c8993ff2bc5dca69071b4720"
+        }
+      ],
+      "code_31k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 30771,
+        "pred_tokens_med": 256,
+        "pp_med": 411.88,
+        "pp_min": 403.73,
+        "pp_max": 432.73,
+        "tg_med": 29.92,
+        "tg_min": 29.33,
+        "tg_max": 34.86,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "5bf85eade04c",
+          "d88202c1617f",
+          "73b74b41ea1a"
+        ]
+      },
+      "code_31k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 432.73,
+          "predicted_per_second": 29.92,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "5bf85eade04c92c38de46ba4d826690c378e844e71f91f04520557cc01488982"
+        },
+        {
+          "run": 2,
+          "prompt_n": 30764,
+          "predicted_n": 256,
+          "prompt_per_second": 403.73,
+          "predicted_per_second": 29.33,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "d88202c1617f61bccf54ff3a7cbb5edc7a1ab29a147dca0523418f4c3713aa28"
+        },
+        {
+          "run": 3,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 411.88,
+          "predicted_per_second": 34.86,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "73b74b41ea1a52ef1a9c35f9b388ed3cbf7dafa4835ea256f0bcab32ddc85beb"
+        }
+      ],
+      "needle_30k": {
+        "prompt_tokens": 28270,
+        "found": 3,
+        "total": 3,
+        "hits": {
+          "NORTH_VAULT_TOKEN": true,
+          "CORE_ROUTER_KEY": true,
+          "SOUTH_BEACON_CODE": true
+        },
+        "response": "NORTH_VAULT_TOKEN=NV-8472-KILO\nCORE_ROUTER_KEY=CR-3195-MIRA\nSOUTH_BEACON_CODE=SB-6048-ZETA"
+      },
+      "coding_eval": {
+        "passed": 5,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "739883ed15b5"
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "056b155e74bc"
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "992480df29f6"
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "44d0ce9f4e4e"
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "8bdc19ad97db"
+          }
+        ]
+      },
+      "peak_rss_gb": 13.2,
+      "pageouts_delta": 15210,
+      "swapouts_delta": 164355,
+      "parity_vs_f16": {
+        "code_20k_exact": "0/3",
+        "code_31k_exact": "0/3"
+      }
+    },
+    {
+      "quant": "dondon_Q2_K_S",
+      "kv_type": "q4_0",
+      "model_file": "Qwen4-35B-A3B-dondon-Q2_K_S.gguf",
+      "model_gb": 13.0,
+      "ctx_size": 36864,
+      "rss_after_load_mb": 12884.5,
+      "mem_info": {
+        "kv_buf1_mib": 202.5,
+        "kv_buf2_mib": 50.62,
+        "kv_total_mib": 253.12,
+        "recurrent_state_mib": 63.09,
+        "ctx_total_mib": 316.21
+      },
+      "code_20k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20077,
+        "pred_tokens_med": 256,
+        "pp_med": 467.9,
+        "pp_min": 452.56,
+        "pp_max": 481.05,
+        "tg_med": 34.38,
+        "tg_min": 32.84,
+        "tg_max": 35.41,
+        "uniq_4gram_min": 0.87,
+        "output_hashes": [
+          "88bd4278555b",
+          "135f9585104c",
+          "de78b237900f"
+        ]
+      },
+      "code_20k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 20080,
+          "predicted_n": 256,
+          "prompt_per_second": 481.05,
+          "predicted_per_second": 35.41,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "88bd4278555bdeb768f8bdf1c5f2082c51a4de1a7a2462e66b0c9d13ecc43ab4"
+        },
+        {
+          "run": 2,
+          "prompt_n": 20073,
+          "predicted_n": 256,
+          "prompt_per_second": 467.9,
+          "predicted_per_second": 32.84,
+          "unique_4gram_ratio": 0.87,
+          "output_sha256": "135f9585104ce902820019ef12045e6b8baf3e1b82cd566acad582eb878502f9"
+        },
+        {
+          "run": 3,
+          "prompt_n": 20077,
+          "predicted_n": 256,
+          "prompt_per_second": 452.56,
+          "predicted_per_second": 34.38,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "de78b237900f0cc477f040205b143c54609df080ee47341c55c40a246db9dbf5"
+        }
+      ],
+      "code_31k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 30771,
+        "pred_tokens_med": 256,
+        "pp_med": 481.86,
+        "pp_min": 461.37,
+        "pp_max": 487.37,
+        "tg_med": 35.31,
+        "tg_min": 32.51,
+        "tg_max": 39.02,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "ee257a7517d3",
+          "f2338fabb5b3",
+          "5d7c4248c6d6"
+        ]
+      },
+      "code_31k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 481.86,
+          "predicted_per_second": 39.02,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "ee257a7517d31f9e184d28c6a3ed5e0d7f5abf3d3af01672e7962123ca245674"
+        },
+        {
+          "run": 2,
+          "prompt_n": 30764,
+          "predicted_n": 256,
+          "prompt_per_second": 487.37,
+          "predicted_per_second": 35.31,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "f2338fabb5b3ff8e49eaee1fdacc8d54d2167cd697f939ff1f2da0441c305bf6"
+        },
+        {
+          "run": 3,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 461.37,
+          "predicted_per_second": 32.51,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "5d7c4248c6d6289bdb6cd716078f1b8583c9076aca105181f00a1c5f2c7643fd"
+        }
+      ],
+      "needle_30k": {
+        "prompt_tokens": 28270,
+        "found": 3,
+        "total": 3,
+        "hits": {
+          "NORTH_VAULT_TOKEN": true,
+          "CORE_ROUTER_KEY": true,
+          "SOUTH_BEACON_CODE": true
+        },
+        "response": "NORTH_VAULT_TOKEN=NV-8472-KILO\nCORE_ROUTER_KEY=CR-3195-MIRA\nSOUTH_BEACON_CODE=SB-6048-ZETA"
+      },
+      "coding_eval": {
+        "passed": 4,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "03246ceba44e"
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "039c6224cffc"
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "4c920b3c409e"
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 47, in <module>\n    assert lex_topo_sort(['c', 'a', 'b', 'd'], [('c', 'b'), ('a', 'b'), ('a', 'b')]) == ['a', 'c', 'b', 'd']\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<tmp.py>\", li",
+            "code_sha256": "5ccef87ec06c"
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "075aeb354753"
+          }
+        ]
+      },
+      "peak_rss_gb": 12.96,
+      "pageouts_delta": 342,
+      "swapouts_delta": 52004,
+      "parity_vs_f16": {
+        "code_20k_exact": "0/3",
+        "code_31k_exact": "0/3"
+      }
+    },
+    {
+      "quant": "dondon_Q2_K_S",
+      "kv_type": "f16_warm",
+      "model_file": "Qwen4-35B-A3B-dondon-Q2_K_S.gguf",
+      "model_gb": 13.0,
+      "ctx_size": 36864,
+      "rss_after_load_mb": 13342.9,
+      "mem_info": {
+        "kv_buf1_mib": 720.0,
+        "kv_buf2_mib": 180.0,
+        "kv_total_mib": 900.0,
+        "recurrent_state_mib": 63.09,
+        "ctx_total_mib": 963.09
+      },
+      "code_20k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20077,
+        "pred_tokens_med": 256,
+        "pp_med": 530.67,
+        "pp_min": 515.58,
+        "pp_max": 576.28,
+        "tg_med": 38.21,
+        "tg_min": 37.42,
+        "tg_max": 38.97,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "a8730f46d076",
+          "02e833139e36",
+          "5ce05873d0f8"
+        ]
+      },
+      "code_20k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 20080,
+          "predicted_n": 256,
+          "prompt_per_second": 576.28,
+          "predicted_per_second": 38.97,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "a8730f46d076bd851683822b5f975b8e149e0aafc04d892560c8115d1b2fee62"
+        },
+        {
+          "run": 2,
+          "prompt_n": 20073,
+          "predicted_n": 256,
+          "prompt_per_second": 530.67,
+          "predicted_per_second": 37.42,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "02e833139e362e366bd36f7967932d08d5a36172496884c4dbf24b0681c14069"
+        },
+        {
+          "run": 3,
+          "prompt_n": 20077,
+          "predicted_n": 256,
+          "prompt_per_second": 515.58,
+          "predicted_per_second": 38.21,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "5ce05873d0f82709d6bb9702dcff02a7f630eca8d7afab507a683bae9ec52f86"
+        }
+      ],
+      "code_31k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 30771,
+        "pred_tokens_med": 256,
+        "pp_med": 446.58,
+        "pp_min": 427.78,
+        "pp_max": 477.66,
+        "tg_med": 33.01,
+        "tg_min": 30.31,
+        "tg_max": 33.66,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "1c48b477dcd8",
+          "5e2ff152e118",
+          "922539c7e55a"
+        ]
+      },
+      "code_31k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 477.66,
+          "predicted_per_second": 33.66,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "1c48b477dcd8f8738928c32ed0021fbafa0c8de16244663828744248c255ce25"
+        },
+        {
+          "run": 2,
+          "prompt_n": 30764,
+          "predicted_n": 256,
+          "prompt_per_second": 427.78,
+          "predicted_per_second": 30.31,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "5e2ff152e118d2fee897b9c49509c57b3a147b71b48a4308e3229c3d5aa2645f"
+        },
+        {
+          "run": 3,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 446.58,
+          "predicted_per_second": 33.01,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "922539c7e55a18f010325640bf27d5d1d7e0d3b50f4f2932070c5091a0151249"
+        }
+      ],
+      "needle_30k": {
+        "prompt_tokens": 28270,
+        "found": 3,
+        "total": 3,
+        "hits": {
+          "NORTH_VAULT_TOKEN": true,
+          "CORE_ROUTER_KEY": true,
+          "SOUTH_BEACON_CODE": true
+        },
+        "response": "NORTH_VAULT_TOKEN=NV-8472-KILO\nCORE_ROUTER_KEY=CR-3195-MIRA\nSOUTH_BEACON_CODE=SB-6048-ZETA"
+      },
+      "coding_eval": {
+        "passed": 4,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "a100863cd2b3"
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "69452f596f26"
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "3aeb9f3e1d13"
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 45, in <module>\n    assert lex_topo_sort(['c', 'a', 'b', 'd'], [('c', 'b'), ('a', 'b'), ('a', 'b')]) == ['a', 'c', 'b', 'd']\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<tmp.py>\", li",
+            "code_sha256": "0fd001849ae6"
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "b9b242e1507b"
+          }
+        ]
+      },
+      "peak_rss_gb": 13.22,
+      "pageouts_delta": 398,
+      "swapouts_delta": 327584
+    },
+    {
+      "quant": "dondon_Q3_K_S",
+      "kv_type": "f16",
+      "model_file": "Qwen4-35B-A3B-dondon-Q3_K_S.gguf",
+      "model_gb": 17.01,
+      "ctx_size": 36864,
+      "rss_after_load_mb": 12191.2,
+      "mem_info": {
+        "kv_buf1_mib": 720.0,
+        "kv_buf2_mib": 180.0,
+        "kv_total_mib": 900.0,
+        "recurrent_state_mib": 63.09,
+        "ctx_total_mib": 963.09
+      },
+      "code_20k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20077,
+        "pred_tokens_med": 256,
+        "pp_med": 495.58,
+        "pp_min": 459.95,
+        "pp_max": 510.98,
+        "tg_med": 33.37,
+        "tg_min": 25.91,
+        "tg_max": 36.46,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "4a89f532c35f",
+          "cf9b0d05377a",
+          "3d9c3163cb17"
+        ]
+      },
+      "code_20k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 20080,
+          "predicted_n": 256,
+          "prompt_per_second": 510.98,
+          "predicted_per_second": 36.46,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "4a89f532c35f4952e2dab95a10af32294714899e791828efbb5c11371e1c82ae"
+        },
+        {
+          "run": 2,
+          "prompt_n": 20073,
+          "predicted_n": 256,
+          "prompt_per_second": 495.58,
+          "predicted_per_second": 33.37,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "cf9b0d05377a6c61bf1e2777de2ffda9d7ef83a309b7c608a177cfbc532de361"
+        },
+        {
+          "run": 3,
+          "prompt_n": 20077,
+          "predicted_n": 256,
+          "prompt_per_second": 459.95,
+          "predicted_per_second": 25.91,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "3d9c3163cb178cf9b7b7c9dbf2348cb4d1bd2ff2d0a0cb3bc0d3d9352316d78e"
+        }
+      ],
+      "code_31k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 30771,
+        "pred_tokens_med": 256,
+        "pp_med": 465.81,
+        "pp_min": 422.02,
+        "pp_max": 469.56,
+        "tg_med": 33.98,
+        "tg_min": 33.58,
+        "tg_max": 34.0,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "9c0cfb043552",
+          "f70d331a760a",
+          "c780b4a4a8b3"
+        ]
+      },
+      "code_31k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 422.02,
+          "predicted_per_second": 33.98,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "9c0cfb0435526e5683f9a274d343ef9008fc866d1795e267c7278c8a6100217d"
+        },
+        {
+          "run": 2,
+          "prompt_n": 30764,
+          "predicted_n": 256,
+          "prompt_per_second": 469.56,
+          "predicted_per_second": 34.0,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "f70d331a760acc24610d06dd06ff3cbea84d7cf6fe42480664fa660c80e51533"
+        },
+        {
+          "run": 3,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 465.81,
+          "predicted_per_second": 33.58,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "c780b4a4a8b32a4128f35600d5fc85e5a09805cef956bf6e51023897afebf702"
+        }
+      ],
+      "needle_30k": {
+        "prompt_tokens": 28270,
+        "found": 3,
+        "total": 3,
+        "hits": {
+          "NORTH_VAULT_TOKEN": true,
+          "CORE_ROUTER_KEY": true,
+          "SOUTH_BEACON_CODE": true
+        },
+        "response": "NORTH_VAULT_TOKEN=NV-8472-KILO\nCORE_ROUTER_KEY=CR-3195-MIRA\nSOUTH_BEACON_CODE=SB-6048-ZETA"
+      },
+      "coding_eval": {
+        "passed": 4,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "91d0df305c08"
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "15a0b4dc2af7"
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "fa9f16450f5c"
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 39, in <module>\n    assert lex_topo_sort(['c', 'a', 'b', 'd'], [('c', 'b'), ('a', 'b'), ('a', 'b')]) == ['a', 'c', 'b', 'd']\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<tmp.py>\", li",
+            "code_sha256": "e4c40d18c503"
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "9771de0586da"
+          }
+        ]
+      },
+      "peak_rss_gb": 12.08,
+      "pageouts_delta": 650,
+      "swapouts_delta": 477322
+    },
+    {
+      "quant": "dondon_Q3_K_S",
+      "kv_type": "q8_0",
+      "model_file": "Qwen4-35B-A3B-dondon-Q3_K_S.gguf",
+      "model_gb": 17.01,
+      "ctx_size": 36864,
+      "rss_after_load_mb": 16929.8,
+      "mem_info": {
+        "kv_buf1_mib": 382.5,
+        "kv_buf2_mib": 95.62,
+        "kv_total_mib": 478.12,
+        "recurrent_state_mib": 63.09,
+        "ctx_total_mib": 541.21
+      },
+      "code_20k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20077,
+        "pred_tokens_med": 256,
+        "pp_med": 471.6,
+        "pp_min": 463.88,
+        "pp_max": 481.24,
+        "tg_med": 35.69,
+        "tg_min": 33.29,
+        "tg_max": 35.94,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "c987771c2d44",
+          "993a8bfcf6ce",
+          "6c3a49652543"
+        ]
+      },
+      "code_20k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 20080,
+          "predicted_n": 256,
+          "prompt_per_second": 481.24,
+          "predicted_per_second": 35.94,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "c987771c2d44cf83f918902e310363b45141f9bcfcb3b165c9dd1bc820ce018f"
+        },
+        {
+          "run": 2,
+          "prompt_n": 20073,
+          "predicted_n": 256,
+          "prompt_per_second": 471.6,
+          "predicted_per_second": 33.29,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "993a8bfcf6ce0ae87ab4d1a1eb9e60c33b3c57302e28a40bd511c5fee7b1c1ce"
+        },
+        {
+          "run": 3,
+          "prompt_n": 20077,
+          "predicted_n": 256,
+          "prompt_per_second": 463.88,
+          "predicted_per_second": 35.69,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "6c3a49652543c0923550e49342f7395f1e3a7b09e7c4e93895bc0ec2755cf22f"
+        }
+      ],
+      "code_31k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 30771,
+        "pred_tokens_med": 256,
+        "pp_med": 459.34,
+        "pp_min": 456.15,
+        "pp_max": 475.0,
+        "tg_med": 34.34,
+        "tg_min": 32.26,
+        "tg_max": 35.72,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "c5cd0c644b59",
+          "c129e2392823",
+          "b1289e2a2cfa"
+        ]
+      },
+      "code_31k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 475.0,
+          "predicted_per_second": 35.72,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "c5cd0c644b59ef12a11afe892df5764c0e24b359696e2a5749e9a9dedc0513f6"
+        },
+        {
+          "run": 2,
+          "prompt_n": 30764,
+          "predicted_n": 256,
+          "prompt_per_second": 459.34,
+          "predicted_per_second": 34.34,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "c129e2392823b1c10c8a0ead06dc4120a94fbc73f348bc6b9c41811875d36955"
+        },
+        {
+          "run": 3,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 456.15,
+          "predicted_per_second": 32.26,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "b1289e2a2cfa9a63403d6e5b3793084e944d79b26da0601ca288486952fd461c"
+        }
+      ],
+      "needle_30k": {
+        "prompt_tokens": 28270,
+        "found": 3,
+        "total": 3,
+        "hits": {
+          "NORTH_VAULT_TOKEN": true,
+          "CORE_ROUTER_KEY": true,
+          "SOUTH_BEACON_CODE": true
+        },
+        "response": "NORTH_VAULT_TOKEN=NV-8472-KILO\nCORE_ROUTER_KEY=CR-3195-MIRA\nSOUTH_BEACON_CODE=SB-6048-ZETA"
+      },
+      "coding_eval": {
+        "passed": 4,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "6b9de3cde293"
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "15a0b4dc2af7"
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "a11b027ab9aa"
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 48, in <module>\n    assert lex_topo_sort(['c', 'a', 'b', 'd'], [('c', 'b'), ('a', 'b'), ('a', 'b')]) == ['a', 'c', 'b', 'd']\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<tmp.py>\", li",
+            "code_sha256": "7680eb77d4bf"
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "1336c88072fe"
+          }
+        ]
+      },
+      "peak_rss_gb": 16.84,
+      "pageouts_delta": 301,
+      "swapouts_delta": 237620,
+      "parity_vs_f16": {
+        "code_20k_exact": "0/3",
+        "code_31k_exact": "0/3"
+      }
+    },
+    {
+      "quant": "dondon_Q3_K_S",
+      "kv_type": "q4_0",
+      "model_file": "Qwen4-35B-A3B-dondon-Q3_K_S.gguf",
+      "model_gb": 17.01,
+      "ctx_size": 36864,
+      "rss_after_load_mb": 16706.5,
+      "mem_info": {
+        "kv_buf1_mib": 202.5,
+        "kv_buf2_mib": 50.62,
+        "kv_total_mib": 253.12,
+        "recurrent_state_mib": 63.09,
+        "ctx_total_mib": 316.21
+      },
+      "code_20k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20077,
+        "pred_tokens_med": 256,
+        "pp_med": 480.27,
+        "pp_min": 473.59,
+        "pp_max": 480.33,
+        "tg_med": 34.5,
+        "tg_min": 33.91,
+        "tg_max": 34.52,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "53616ab7d74e",
+          "60629bfa1d3d",
+          "af88acc27708"
+        ]
+      },
+      "code_20k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 20080,
+          "predicted_n": 256,
+          "prompt_per_second": 480.33,
+          "predicted_per_second": 33.91,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "53616ab7d74e027a5555f9b814d6272e15461d90b3d1ba381042f3835ee9511f"
+        },
+        {
+          "run": 2,
+          "prompt_n": 20073,
+          "predicted_n": 256,
+          "prompt_per_second": 473.59,
+          "predicted_per_second": 34.52,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "60629bfa1d3de8063a756427f43a938899e58d3443eb54b8b18082742c31426c"
+        },
+        {
+          "run": 3,
+          "prompt_n": 20077,
+          "predicted_n": 256,
+          "prompt_per_second": 480.27,
+          "predicted_per_second": 34.5,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "af88acc277080a448117c6497627bc99f4b9dca20d5f9c6b5f2c9d0dd5649414"
+        }
+      ],
+      "code_31k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 30771,
+        "pred_tokens_med": 256,
+        "pp_med": 465.25,
+        "pp_min": 462.62,
+        "pp_max": 469.0,
+        "tg_med": 33.34,
+        "tg_min": 33.13,
+        "tg_max": 33.53,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "bdd2e88f3bdc",
+          "6d51cf63b75a",
+          "688f3b95ecfa"
+        ]
+      },
+      "code_31k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 462.62,
+          "predicted_per_second": 33.13,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "bdd2e88f3bdc0ed49a229f57c217c23743abe6809447ed50d59ca2f1e2c7343f"
+        },
+        {
+          "run": 2,
+          "prompt_n": 30764,
+          "predicted_n": 256,
+          "prompt_per_second": 469.0,
+          "predicted_per_second": 33.34,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "6d51cf63b75af1b0a0ebe54afee3fe6c53a665f945073c8afc5e588a0a68554a"
+        },
+        {
+          "run": 3,
+          "prompt_n": 30771,
+          "predicted_n": 256,
+          "prompt_per_second": 465.25,
+          "predicted_per_second": 33.53,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "688f3b95ecfab1265b02f6c7cb6ed92d1ebe735bc5bf311c9887428b1e7b859b"
+        }
+      ],
+      "needle_30k": {
+        "prompt_tokens": 28270,
+        "found": 3,
+        "total": 3,
+        "hits": {
+          "NORTH_VAULT_TOKEN": true,
+          "CORE_ROUTER_KEY": true,
+          "SOUTH_BEACON_CODE": true
+        },
+        "response": "NORTH_VAULT_TOKEN=NV-8472-KILO\nCORE_ROUTER_KEY=CR-3195-MIRA\nSOUTH_BEACON_CODE=SB-6048-ZETA"
+      },
+      "coding_eval": {
+        "passed": 4,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 49, in <module>\n    assert uncovered_gaps([(1, 3), (2, 5), (7, 9)], 0, 10) == [(0, 1), (5, 7), (9, 10)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError",
+            "code_sha256": "c7d0fcf21685"
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "15a0b4dc2af7"
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "35cd17ad7526"
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "c577be8d04f5"
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_sha256": "226adee4e4eb"
+          }
+        ]
+      },
+      "peak_rss_gb": 16.69,
+      "pageouts_delta": 262,
+      "swapouts_delta": 66144,
+      "parity_vs_f16": {
+        "code_20k_exact": "0/3",
+        "code_31k_exact": "0/3"
+      }
+    }
+  ]
+}

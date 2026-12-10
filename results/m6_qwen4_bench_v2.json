@@ -1,0 +1,1037 @@
+{
+  "ts_utc": "2026-12-09T03:46:08Z",
+  "hardware": "Apple M6 (Mac18,5, 12c CPU / 12c GPU, Metal 4, 32 GB Unified Memory)",
+  "protocol": "llama-server /v1/chat/completions, Jinja template, temp=0, cache_prompt=false, warmup+median of 3 fresh prompts, -fa on, -ot token_embd.weight=CPU,per_layer_token_embd=CPU",
+  "llama_version_tail": [
+    "version: 1.1.1 (build 12977, commit 1579b0254)",
+    "built with AppleClang 21.0.0.21000401 for Darwin arm64"
+  ],
+  "runs": [
+    {
+      "quant": "dondon_IQ2_XXS",
+      "model_file": "Qwen4-35B-A3B-dondon-IQ2_XXS.gguf",
+      "model_gb": 9.0,
+      "engram_gb": 11.52,
+      "use_mtp": false,
+      "rss_after_load_mb": 9282.7,
+      "code_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 1425,
+        "pred_tokens_med": 115,
+        "pp_med": 680.47,
+        "pp_min": 674.22,
+        "pp_max": 762.77,
+        "tg_med": 47.96,
+        "tg_min": 40.83,
+        "tg_max": 49.2,
+        "uniq_4gram_min": 0.936,
+        "output_hashes": [
+          "40ccf76b94dc",
+          "26146b5f1f9e",
+          "11449a8576de"
+        ]
+      },
+      "code_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 1426,
+          "predicted_n": 181,
+          "prompt_per_second": 680.47,
+          "predicted_per_second": 49.2,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.97,
+          "output_sha256": "40ccf76b94dcac1851a5e1374388565864ed220d396b2a995d2d573d5fa95877",
+          "preview": "I'll build a complete WAL + segmented KV store. Let me first check the environment and then write the implementation.  **Tool: Bash**  ```ba"
+        },
+        {
+          "run": 2,
+          "prompt_n": 1420,
+          "predicted_n": 115,
+          "prompt_per_second": 762.77,
+          "predicted_per_second": 47.96,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.936,
+          "output_sha256": "26146b5f1f9eabcf777292c2328b6150ac85fd0e8518d36c24e1f8f1d48507ca",
+          "preview": "I'll build a production-grade cooperative scheduler. Let me start by checking the workspace and Python version.  ---  **Tool: bash**  ``` py"
+        },
+        {
+          "run": 3,
+          "prompt_n": 1425,
+          "predicted_n": 104,
+          "prompt_per_second": 674.22,
+          "predicted_per_second": 40.83,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "11449a8576decbbee7df18f017d69e4034860ea42da270167ff8d950f2bea057",
+          "preview": "I'll build a complete streaming query engine. Let me start by checking the workspace and then write the implementation.  **Tool: Bash**  ```"
+        }
+      ],
+      "prose_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 891,
+        "pred_tokens_med": 512,
+        "pp_med": 577.51,
+        "pp_min": 535.28,
+        "pp_max": 615.29,
+        "tg_med": 42.11,
+        "tg_min": 39.79,
+        "tg_max": 43.07,
+        "uniq_4gram_min": 0.995,
+        "output_hashes": [
+          "47f74896dd21",
+          "2888350c3a40",
+          "463a81eb83cc"
+        ]
+      },
+      "prose_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 891,
+          "predicted_n": 512,
+          "prompt_per_second": 535.28,
+          "predicted_per_second": 42.11,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.995,
+          "output_sha256": "47f74896dd219e2846957b77d58f3316322cae65527bc901bbe7b4259929c68e",
+          "preview": "The dossier you've been handed is a single observation repeated across ten clusters, and that repetition is itself the most informative part"
+        },
+        {
+          "run": 2,
+          "prompt_n": 894,
+          "predicted_n": 512,
+          "prompt_per_second": 577.51,
+          "predicted_per_second": 39.79,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.998,
+          "output_sha256": "2888350c3a4009c7a56c7b52234c3a18b05a217b0e38d0ef26faadf384bcc530",
+          "preview": "# When Reahead and Page-Cache Residency Beat O_DIRECT Under Memory Pressure, and When Double-Buffering Produces Silent Latency Cliffs  ## Th"
+        },
+        {
+          "run": 3,
+          "prompt_n": 880,
+          "predicted_n": 512,
+          "prompt_per_second": 615.29,
+          "predicted_per_second": 43.07,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.995,
+          "output_sha256": "463a81eb83cca9f631d87dfedf856f4286b67cf5ecef094aa6c42d6eba4788a0",
+          "preview": "The dossier you've supplied is a set of ten identical telemetry summaries from clusters 2991 through 3001, each reporting the same finding: "
+        }
+      ],
+      "code_4k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 5262,
+        "pred_tokens_med": 512,
+        "pp_med": 542.58,
+        "pp_min": 532.49,
+        "pp_max": 570.1,
+        "tg_med": 39.86,
+        "tg_min": 38.89,
+        "tg_max": 40.26,
+        "uniq_4gram_min": 0.949,
+        "output_hashes": [
+          "abf6aba6e14e",
+          "1c551edd6340",
+          "88b6e134fafd"
+        ]
+      },
+      "code_16k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20763,
+        "pred_tokens_med": 512,
+        "pp_med": 486.91,
+        "pp_min": 455.82,
+        "pp_max": 501.92,
+        "tg_med": 39.59,
+        "tg_min": 35.52,
+        "tg_max": 40.0,
+        "uniq_4gram_min": 0.949,
+        "output_hashes": [
+          "5ba3927c8f9b",
+          "77332eb2617a",
+          "7f06c80e2d33"
+        ]
+      },
+      "coding_eval": {
+        "passed": 3,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 39, in <module>\n    assert uncovered_gaps([(-5, 2), (10, 20), (4, 4), (6, 3)], 0, 10) == [(2, 10)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError",
+            "code_len": 1113
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": false,
+            "msg": "Traceback (most recent call last):\n  File \"<tmp.py>\", line 69, in <module>\n    assert c.get('b', now=6.0) is None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError",
+            "code_len": 1791
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 2616
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1403
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1028
+          }
+        ]
+      },
+      "peak_rss_gb": 10.34,
+      "pageouts_delta": 24,
+      "swapouts_delta": 70580
+    },
+    {
+      "quant": "dondon_IQ2_XXS",
+      "model_file": "Qwen4-35B-A3B-dondon-IQ2_XXS.gguf",
+      "model_gb": 9.0,
+      "engram_gb": 11.52,
+      "use_mtp": true,
+      "rss_after_load_mb": 11432.3,
+      "code_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 1425,
+        "pred_tokens_med": 143,
+        "pp_med": 513.12,
+        "pp_min": 466.22,
+        "pp_max": 517.23,
+        "tg_med": 39.38,
+        "tg_min": 35.8,
+        "tg_max": 46.24,
+        "uniq_4gram_min": 1.0,
+        "output_hashes": [
+          "5b6bb57bbb98",
+          "51cd2949ecf4",
+          "80e688efa61e"
+        ],
+        "draft_accept_pct_med": 57.33
+      },
+      "code_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 1426,
+          "predicted_n": 512,
+          "prompt_per_second": 513.12,
+          "predicted_per_second": 35.8,
+          "draft_n": 642,
+          "draft_n_accepted": 297,
+          "draft_accept_pct": 46.26,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "5b6bb57bbb9853f9966e9994132a3a411d4af3cbd348121304d382920c99ac9e",
+          "preview": "I'll build a complete WAL + segmented KV store. Let me start by setting up the project structure and the core primitives.  ```python \"\"\" wal"
+        },
+        {
+          "run": 2,
+          "prompt_n": 1420,
+          "predicted_n": 143,
+          "prompt_per_second": 517.23,
+          "predicted_per_second": 46.24,
+          "draft_n": 147,
+          "draft_n_accepted": 93,
+          "draft_accept_pct": 63.27,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "51cd2949ecf4d81b61a227ac30af125fe26c66f10b0fcaf84d72d9283b8815df",
+          "preview": "I'll build a production-grade cooperative scheduler. Let me start by checking the workspace and Python version.  ---  **Tool: bash**  ``` py"
+        },
+        {
+          "run": 3,
+          "prompt_n": 1425,
+          "predicted_n": 69,
+          "prompt_per_second": 466.22,
+          "predicted_per_second": 39.38,
+          "draft_n": 75,
+          "draft_n_accepted": 43,
+          "draft_accept_pct": 57.33,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "80e688efa61eb08731953f87b49a4f3bd7fad4b8ab0e3432a53a81e8fe988828",
+          "preview": "I'll build a complete streaming query engine. Let me start by checking the workspace and then write the implementation.  **Tool: Bash**  ```"
+        }
+      ],
+      "prose_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 891,
+        "pred_tokens_med": 512,
+        "pp_med": 506.31,
+        "pp_min": 460.52,
+        "pp_max": 508.85,
+        "tg_med": 31.48,
+        "tg_min": 30.63,
+        "tg_max": 32.24,
+        "uniq_4gram_min": 0.998,
+        "output_hashes": [
+          "b25436ad1dec",
+          "2598b856eab6",
+          "80ad4b6050e2"
+        ],
+        "draft_accept_pct_med": 41.68
+      },
+      "prose_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 891,
+          "predicted_n": 512,
+          "prompt_per_second": 460.52,
+          "predicted_per_second": 31.48,
+          "draft_n": 679,
+          "draft_n_accepted": 283,
+          "draft_accept_pct": 41.68,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "b25436ad1decc5c42d9c01457e6756ad7f8d97290950c46ae05a9ef0f571d999",
+          "preview": "The dossier you've been handed is a single observation repeated across ten clusters, and that repetition is itself the most informative part"
+        },
+        {
+          "run": 2,
+          "prompt_n": 894,
+          "predicted_n": 512,
+          "prompt_per_second": 508.85,
+          "predicted_per_second": 30.63,
+          "draft_n": 692,
+          "draft_n_accepted": 280,
+          "draft_accept_pct": 40.46,
+          "unique_4gram_ratio": 0.998,
+          "output_sha256": "2598b856eab6322625adc27d371d9a6b63320ec0db9e65ffca81d865870311dc",
+          "preview": "The question of when page-cache residency and readahead outperform O_DIRECT for streaming model weights from NVMe is best answered by first "
+        },
+        {
+          "run": 3,
+          "prompt_n": 880,
+          "predicted_n": 512,
+          "prompt_per_second": 506.31,
+          "predicted_per_second": 32.24,
+          "draft_n": 663,
+          "draft_n_accepted": 288,
+          "draft_accept_pct": 43.44,
+          "unique_4gram_ratio": 0.998,
+          "output_sha256": "80ad4b6050e2b9b7ef7a62269bf30becb8b3baf88f0e937f811b66f0a0817a54",
+          "preview": "The dossier you've supplied is a set of ten identical telemetry summaries from clusters 2991 through 3001, each reporting the same finding: "
+        }
+      ],
+      "peak_rss_gb": 12.59,
+      "pageouts_delta": 3,
+      "swapouts_delta": 0,
+      "parity_vs_nomtp": {
+        "code_1k_exact": false,
+        "prose_1k_exact": false
+      }
+    },
+    {
+      "quant": "dondon_Q2_K_S",
+      "model_file": "Qwen4-35B-A3B-dondon-Q2_K_S.gguf",
+      "model_gb": 13.0,
+      "engram_gb": 11.52,
+      "use_mtp": false,
+      "rss_after_load_mb": 13039.0,
+      "code_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 1425,
+        "pred_tokens_med": 512,
+        "pp_med": 597.95,
+        "pp_min": 588.73,
+        "pp_max": 614.81,
+        "tg_med": 40.4,
+        "tg_min": 37.4,
+        "tg_max": 40.82,
+        "uniq_4gram_min": 0.928,
+        "output_hashes": [
+          "f568cc476461",
+          "00e367afdc34",
+          "f2af0ae4666a"
+        ]
+      },
+      "code_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 1426,
+          "predicted_n": 512,
+          "prompt_per_second": 588.73,
+          "predicted_per_second": 37.4,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "f568cc4764615fd27d961849e71f3655511fd2d8415aecd5402aa0d43f04ddc5",
+          "preview": "Below is a complete, self-contained implementation. It reuses the `NodeShard_*` classes from the snapshot as the routing layer, and layers a"
+        },
+        {
+          "run": 2,
+          "prompt_n": 1420,
+          "predicted_n": 512,
+          "prompt_per_second": 614.81,
+          "predicted_per_second": 40.4,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "00e367afdc34d1fa3085a497d828276937c8db5a4a619a8ecb9a8d126a967c7e",
+          "preview": "Below is a complete, self-contained implementation. It is written as a single module (`coop_scheduler.py`) so it can be dropped in as-is, fo"
+        },
+        {
+          "run": 3,
+          "prompt_n": 1425,
+          "predicted_n": 512,
+          "prompt_per_second": 597.95,
+          "predicted_per_second": 40.82,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.928,
+          "output_sha256": "f2af0ae4666a1ffd320f80332376367d0cee0ca25ced53ec8ab25f869ee17fe3",
+          "preview": "Below is a complete, self-contained Python 3.12 streaming SQL-like query engine over JSONL files. It supports:  - JSONL streaming reads - pr"
+        }
+      ],
+      "prose_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 891,
+        "pred_tokens_med": 512,
+        "pp_med": 572.1,
+        "pp_min": 569.67,
+        "pp_max": 593.46,
+        "tg_med": 39.24,
+        "tg_min": 39.17,
+        "tg_max": 39.57,
+        "uniq_4gram_min": 0.998,
+        "output_hashes": [
+          "8f04535c2e53",
+          "e56a0339606d",
+          "f844f4bc7e0a"
+        ]
+      },
+      "prose_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 891,
+          "predicted_n": 512,
+          "prompt_per_second": 593.46,
+          "predicted_per_second": 39.24,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "8f04535c2e53768e5b63f0d1f46ce70e890c71db39c158dd7058397d79f02950",
+          "preview": "The dossier you've supplied is eleven copies of a single observation \u2014 clusters 997 through 1007 all report the same knee at seventy percent"
+        },
+        {
+          "run": 2,
+          "prompt_n": 894,
+          "predicted_n": 512,
+          "prompt_per_second": 572.1,
+          "predicted_per_second": 39.57,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "e56a0339606dcb044b6f4c00cb113ffa8c3c44c85e567a02a97b455e45ae8708",
+          "preview": "The dossier you've supplied is eleven copies of a single sentence, differing only in cluster identifier. That is worth naming before anythin"
+        },
+        {
+          "run": 3,
+          "prompt_n": 880,
+          "predicted_n": 512,
+          "prompt_per_second": 569.67,
+          "predicted_per_second": 39.17,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.998,
+          "output_sha256": "f844f4bc7e0ae92b9ce6f1340918761bb40229d9a0739c4df1c095870817e4fd",
+          "preview": "The dossier you've supplied is uniform across all eleven clusters: the same sentence, repeated with a different cluster number. That's a tem"
+        }
+      ],
+      "code_4k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 5262,
+        "pred_tokens_med": 512,
+        "pp_med": 528.84,
+        "pp_min": 517.09,
+        "pp_max": 529.12,
+        "tg_med": 38.34,
+        "tg_min": 32.79,
+        "tg_max": 38.45,
+        "uniq_4gram_min": 0.907,
+        "output_hashes": [
+          "e7b32221e370",
+          "fda0d2caa649",
+          "4a51ee61fe3c"
+        ]
+      },
+      "code_16k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20763,
+        "pred_tokens_med": 512,
+        "pp_med": 494.1,
+        "pp_min": 493.79,
+        "pp_max": 499.93,
+        "tg_med": 37.17,
+        "tg_min": 36.78,
+        "tg_max": 37.36,
+        "uniq_4gram_min": 0.898,
+        "output_hashes": [
+          "a3c51544dade",
+          "fe710cdc1f80",
+          "7082eb3d6a68"
+        ]
+      },
+      "coding_eval": {
+        "passed": 5,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1347
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1725
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 2237
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1368
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 924
+          }
+        ]
+      },
+      "peak_rss_gb": 13.69,
+      "pageouts_delta": 363,
+      "swapouts_delta": 143592
+    },
+    {
+      "quant": "dondon_Q2_K_S",
+      "model_file": "Qwen4-35B-A3B-dondon-Q2_K_S.gguf",
+      "model_gb": 13.0,
+      "engram_gb": 11.52,
+      "use_mtp": true,
+      "rss_after_load_mb": 15245.6,
+      "code_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 1425,
+        "pred_tokens_med": 512,
+        "pp_med": 531.24,
+        "pp_min": 525.74,
+        "pp_max": 591.68,
+        "tg_med": 42.14,
+        "tg_min": 41.32,
+        "tg_max": 49.12,
+        "uniq_4gram_min": 0.984,
+        "output_hashes": [
+          "400e16ddb9e9",
+          "d2e02529403c",
+          "00fa08a9dd88"
+        ],
+        "draft_accept_pct_med": 56.14
+      },
+      "code_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 1426,
+          "predicted_n": 512,
+          "prompt_per_second": 591.68,
+          "predicted_per_second": 41.32,
+          "draft_n": 597,
+          "draft_n_accepted": 311,
+          "draft_accept_pct": 52.09,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "400e16ddb9e9a95a98d6c81b0de5fe3418fa55baa465edce5efc9b3fe1aec19e",
+          "preview": "Below is a complete, self-contained implementation. It reuses the `NodeShard_*` classes from the snapshot as the routing layer (they are re-"
+        },
+        {
+          "run": 2,
+          "prompt_n": 1420,
+          "predicted_n": 512,
+          "prompt_per_second": 531.24,
+          "predicted_per_second": 42.14,
+          "draft_n": 570,
+          "draft_n_accepted": 320,
+          "draft_accept_pct": 56.14,
+          "unique_4gram_ratio": 0.993,
+          "output_sha256": "d2e02529403cd8143533c005991bee8e70bc2eb18916732405ec437d1733d876",
+          "preview": "Below is a complete, self-contained implementation. It is written as a single module (`coop_scheduler.py`) so it can be dropped in as-is, fo"
+        },
+        {
+          "run": 3,
+          "prompt_n": 1425,
+          "predicted_n": 512,
+          "prompt_per_second": 525.74,
+          "predicted_per_second": 49.12,
+          "draft_n": 489,
+          "draft_n_accepted": 348,
+          "draft_accept_pct": 71.17,
+          "unique_4gram_ratio": 0.984,
+          "output_sha256": "00fa08a9dd88f549e0bf12994f5f0c554c0dbe1566447b56ead3fa3415f4888e",
+          "preview": "Below is a complete, self-contained Python 3.12 streaming SQL-like query engine over JSONL files. It supports:  - JSONL streaming reads - pr"
+        }
+      ],
+      "prose_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 891,
+        "pred_tokens_med": 512,
+        "pp_med": 510.78,
+        "pp_min": 489.15,
+        "pp_max": 514.26,
+        "tg_med": 33.29,
+        "tg_min": 31.73,
+        "tg_max": 34.62,
+        "uniq_4gram_min": 0.998,
+        "output_hashes": [
+          "37aacd062f1b",
+          "0e864378ee55",
+          "a22c470d22b2"
+        ],
+        "draft_accept_pct_med": 41.05
+      },
+      "prose_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 891,
+          "predicted_n": 512,
+          "prompt_per_second": 489.15,
+          "predicted_per_second": 34.62,
+          "draft_n": 687,
+          "draft_n_accepted": 282,
+          "draft_accept_pct": 41.05,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "37aacd062f1b5fdc53dea717df7e4539c74e199cda851757476c2e1b1f23b01b",
+          "preview": "The dossier you've supplied is eleven copies of a single observation \u2014 that median latency holds until concurrent burst depth crosses roughl"
+        },
+        {
+          "run": 2,
+          "prompt_n": 894,
+          "predicted_n": 512,
+          "prompt_per_second": 514.26,
+          "predicted_per_second": 31.73,
+          "draft_n": 730,
+          "draft_n_accepted": 267,
+          "draft_accept_pct": 36.58,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "0e864378ee553ecb23f1ca10784c34dd747aafdf2c0cbad46ec6bc7ea86f6f56",
+          "preview": "The dossier you've supplied is eleven copies of a single sentence, differing only in cluster identifier. That is worth naming before anythin"
+        },
+        {
+          "run": 3,
+          "prompt_n": 880,
+          "predicted_n": 512,
+          "prompt_per_second": 510.78,
+          "predicted_per_second": 33.29,
+          "draft_n": 674,
+          "draft_n_accepted": 285,
+          "draft_accept_pct": 42.28,
+          "unique_4gram_ratio": 0.998,
+          "output_sha256": "a22c470d22b26c5e52109e58e89dffb85ba1122a9070a80f4dfe03888564c0ae",
+          "preview": "The dossier you've supplied is a set of eleven near-identical telemetry notes about queueing behavior at seventy percent bandwidth utilizati"
+        }
+      ],
+      "code_4k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 5262,
+        "pred_tokens_med": 512,
+        "pp_med": 470.58,
+        "pp_min": 463.67,
+        "pp_max": 488.47,
+        "tg_med": 38.66,
+        "tg_min": 34.94,
+        "tg_max": 40.44,
+        "uniq_4gram_min": 0.996,
+        "output_hashes": [
+          "aad0edd726ec",
+          "cd1947de5841",
+          "f9b36bad6327"
+        ],
+        "draft_accept_pct_med": 50.33
+      },
+      "code_16k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20763,
+        "pred_tokens_med": 512,
+        "pp_med": 460.56,
+        "pp_min": 451.86,
+        "pp_max": 461.79,
+        "tg_med": 37.43,
+        "tg_min": 37.02,
+        "tg_max": 47.38,
+        "uniq_4gram_min": 0.906,
+        "output_hashes": [
+          "174ad0080f46",
+          "4e4a90d7b86f",
+          "162426d3dd8f"
+        ],
+        "draft_accept_pct_med": 49.03
+      },
+      "peak_rss_gb": 16.9,
+      "pageouts_delta": 130,
+      "swapouts_delta": 84176,
+      "parity_vs_nomtp": {
+        "code_1k_exact": false,
+        "prose_1k_exact": false
+      }
+    },
+    {
+      "quant": "dondon_Q3_K_S",
+      "model_file": "Qwen4-35B-A3B-dondon-Q3_K_S.gguf",
+      "model_gb": 17.01,
+      "engram_gb": 11.52,
+      "use_mtp": false,
+      "rss_after_load_mb": 16816.9,
+      "code_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 1425,
+        "pred_tokens_med": 512,
+        "pp_med": 645.52,
+        "pp_min": 549.16,
+        "pp_max": 723.33,
+        "tg_med": 36.58,
+        "tg_min": 33.93,
+        "tg_max": 41.66,
+        "uniq_4gram_min": 0.982,
+        "output_hashes": [
+          "b88e2cc8873b",
+          "1d1d043f6e30",
+          "34f5d6769508"
+        ]
+      },
+      "code_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 1426,
+          "predicted_n": 512,
+          "prompt_per_second": 723.33,
+          "predicted_per_second": 41.66,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "b88e2cc8873b6c28751b62fbf0a23a63c94b3ccd847d628da81dc3be7a2dd0c5",
+          "preview": "Below is a complete, dependency-free implementation (`wal_kv.py`) plus a `unittest` suite. It layers a CRC32-framed write-ahead log under a "
+        },
+        {
+          "run": 2,
+          "prompt_n": 1420,
+          "predicted_n": 512,
+          "prompt_per_second": 645.52,
+          "predicted_per_second": 36.58,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "1d1d043f6e302c3f8c6f95b70391b6d58eaa2400295e507bfb943f8ce93a4b6c",
+          "preview": "Below is a complete, dependency-free implementation (`coopsched.py`) plus a `unittest` suite. It is written for Python 3.12 (PEP 696 type-pa"
+        },
+        {
+          "run": 3,
+          "prompt_n": 1425,
+          "predicted_n": 512,
+          "prompt_per_second": 549.16,
+          "predicted_per_second": 33.93,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.982,
+          "output_sha256": "34f5d676950838f293d7a41003eabfbdac161b3f32e930bf576efd740e8d07a8",
+          "preview": "Below is a complete, self-contained module (`streamsql.py`) implementing a streaming, pull-based SQL-like query engine over JSONL sources, p"
+        }
+      ],
+      "prose_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 891,
+        "pred_tokens_med": 512,
+        "pp_med": 468.49,
+        "pp_min": 445.41,
+        "pp_max": 485.84,
+        "tg_med": 31.66,
+        "tg_min": 31.05,
+        "tg_max": 33.04,
+        "uniq_4gram_min": 0.997,
+        "output_hashes": [
+          "626066b941c8",
+          "ad8db01273dc",
+          "c5ac35d78e79"
+        ]
+      },
+      "prose_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 891,
+          "predicted_n": 512,
+          "prompt_per_second": 468.49,
+          "predicted_per_second": 31.05,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.997,
+          "output_sha256": "626066b941c880464e5f0175d401902c5e0b79bdfdf157c33753f640d3b9c382",
+          "preview": "## Why the arithmetic changes at decode time  The transition from compute-bound to memory-bandwidth-bound in sparse Mixture-of-Experts decod"
+        },
+        {
+          "run": 2,
+          "prompt_n": 894,
+          "predicted_n": 512,
+          "prompt_per_second": 485.84,
+          "predicted_per_second": 33.04,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "ad8db01273dc645d8d346e46af22496c4f881cbbe9342ca708544baeb5cfac74",
+          "preview": "The dossier you've supplied is eleven copies of a single observation, renumbered across clusters 1994 through 2004. That's worth naming befo"
+        },
+        {
+          "run": 3,
+          "prompt_n": 880,
+          "predicted_n": 512,
+          "prompt_per_second": 445.41,
+          "predicted_per_second": 31.66,
+          "draft_n": 0,
+          "draft_n_accepted": 0,
+          "draft_accept_pct": null,
+          "unique_4gram_ratio": 0.998,
+          "output_sha256": "c5ac35d78e7943e10c6665f847d4cae919fe378e803748986314c6877fec916c",
+          "preview": "The dossier you've supplied is a set of eleven near-identical telemetry summaries from clusters #2991 through #3001, all reporting the same "
+        }
+      ],
+      "code_4k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 5262,
+        "pred_tokens_med": 512,
+        "pp_med": 462.49,
+        "pp_min": 462.18,
+        "pp_max": 467.31,
+        "tg_med": 34.12,
+        "tg_min": 31.82,
+        "tg_max": 34.64,
+        "uniq_4gram_min": 0.995,
+        "output_hashes": [
+          "7811af199f4b",
+          "7bf8659349dc",
+          "08ad67061210"
+        ]
+      },
+      "code_16k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 20763,
+        "pred_tokens_med": 512,
+        "pp_med": 464.65,
+        "pp_min": 438.13,
+        "pp_max": 491.01,
+        "tg_med": 30.18,
+        "tg_min": 28.25,
+        "tg_max": 35.79,
+        "uniq_4gram_min": 0.992,
+        "output_hashes": [
+          "77ab755dd2a3",
+          "9d61d23e946f",
+          "1ef47e1cbf6d"
+        ]
+      },
+      "coding_eval": {
+        "passed": 5,
+        "total": 5,
+        "tasks": [
+          {
+            "id": "t1_interval_merge_gaps",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1365
+          },
+          {
+            "id": "t2_lru_ttl_evict",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1525
+          },
+          {
+            "id": "t3_cron_expr_parser",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 2263
+          },
+          {
+            "id": "t4_topo_lex_cycle",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1305
+          },
+          {
+            "id": "t5_token_bucket_rate",
+            "pass": true,
+            "msg": "PASS",
+            "code_len": 1015
+          }
+        ]
+      },
+      "peak_rss_gb": 17.1,
+      "pageouts_delta": 609,
+      "swapouts_delta": 300596
+    },
+    {
+      "quant": "dondon_Q3_K_S",
+      "model_file": "Qwen4-35B-A3B-dondon-Q3_K_S.gguf",
+      "model_gb": 17.01,
+      "engram_gb": 11.52,
+      "use_mtp": true,
+      "rss_after_load_mb": 19069.5,
+      "code_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 1425,
+        "pred_tokens_med": 512,
+        "pp_med": 533.57,
+        "pp_min": 482.46,
+        "pp_max": 575.09,
+        "tg_med": 38.01,
+        "tg_min": 36.97,
+        "tg_max": 40.09,
+        "uniq_4gram_min": 0.983,
+        "output_hashes": [
+          "7e45cac5b33b",
+          "1d1d043f6e30",
+          "2ffbdc20bc93"
+        ],
+        "draft_accept_pct_med": 52.78
+      },
+      "code_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 1426,
+          "predicted_n": 512,
+          "prompt_per_second": 575.09,
+          "predicted_per_second": 40.09,
+          "draft_n": 583,
+          "draft_n_accepted": 316,
+          "draft_accept_pct": 54.2,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "7e45cac5b33b2679f31e9250a07ec63be1c46fbcb662927d48c157842ec514dc",
+          "preview": "Below is a complete, dependency-free implementation (`wal_kv.py`) plus a `unittest` suite. It layers a CRC32-framed write-ahead log under a "
+        },
+        {
+          "run": 2,
+          "prompt_n": 1420,
+          "predicted_n": 512,
+          "prompt_per_second": 533.57,
+          "predicted_per_second": 38.01,
+          "draft_n": 593,
+          "draft_n_accepted": 313,
+          "draft_accept_pct": 52.78,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "1d1d043f6e302c3f8c6f95b70391b6d58eaa2400295e507bfb943f8ce93a4b6c",
+          "preview": "Below is a complete, dependency-free implementation (`coopsched.py`) plus a `unittest` suite. It is written for Python 3.12 (PEP 696 type-pa"
+        },
+        {
+          "run": 3,
+          "prompt_n": 1425,
+          "predicted_n": 512,
+          "prompt_per_second": 482.46,
+          "predicted_per_second": 36.97,
+          "draft_n": 612,
+          "draft_n_accepted": 306,
+          "draft_accept_pct": 50.0,
+          "unique_4gram_ratio": 0.983,
+          "output_sha256": "2ffbdc20bc93e24ade5e09cb3fc20f8aed70bb7ab7abb676ce29154342acc1cb",
+          "preview": "Below is a complete, self-contained module (`streamsql.py`) implementing a streaming, pull-based SQL-like query engine over JSONL sources, p"
+        }
+      ],
+      "prose_1k": {
+        "n_runs": 3,
+        "prompt_tokens_med": 891,
+        "pred_tokens_med": 512,
+        "pp_med": 492.18,
+        "pp_min": 436.67,
+        "pp_max": 496.71,
+        "tg_med": 35.41,
+        "tg_min": 32.53,
+        "tg_max": 35.81,
+        "uniq_4gram_min": 0.997,
+        "output_hashes": [
+          "626066b941c8",
+          "a00ee03ba1d3",
+          "757d450ec071"
+        ],
+        "draft_accept_pct_med": 45.37
+      },
+      "prose_1k_raw": [
+        {
+          "run": 1,
+          "prompt_n": 891,
+          "predicted_n": 512,
+          "prompt_per_second": 436.67,
+          "predicted_per_second": 35.41,
+          "draft_n": 626,
+          "draft_n_accepted": 302,
+          "draft_accept_pct": 48.24,
+          "unique_4gram_ratio": 0.997,
+          "output_sha256": "626066b941c880464e5f0175d401902c5e0b79bdfdf157c33753f640d3b9c382",
+          "preview": "## Why the arithmetic changes at decode time  The transition from compute-bound to memory-bandwidth-bound in sparse Mixture-of-Experts decod"
+        },
+        {
+          "run": 2,
+          "prompt_n": 894,
+          "predicted_n": 512,
+          "prompt_per_second": 492.18,
+          "predicted_per_second": 32.53,
+          "draft_n": 709,
+          "draft_n_accepted": 273,
+          "draft_accept_pct": 38.5,
+          "unique_4gram_ratio": 1.0,
+          "output_sha256": "a00ee03ba1d34ebf274c65b9b302ddd96182be98948a3b1a0a4fa6497c643650",
+          "preview": "The dossier you've supplied is eleven copies of a single observation, renumbered across clusters 1994 through 2004. That's worth naming befo"
+        },
+        {
+          "run": 3,
+          "prompt_n": 880,
+          "predicted_n": 512,
+          "prompt_per_second": 496.71,
+          "predicted_per_second": 35.81,
+          "draft_n": 648,
+          "draft_n_accepted": 294,
+          "draft_accept_pct": 45.37,
+          "unique_4gram_ratio": 0.998,
+          "output_sha256": "757d450ec07182d48a6e7598489ac3b4f9c8932df796d273d0a6c351eea3cc94",
+          "preview": "The dossier you've supplied is a set of eleven near-identical telemetry summaries from clusters #2991 through #3001, all reporting the same "
+        }
+      ],
+      "peak_rss_gb": 18.97,
+      "pageouts_delta": 698,
+      "swapouts_delta": 50608,
+      "parity_vs_nomtp": {
+        "code_1k_exact": false,
+        "prose_1k_exact": false
+      }
+    }
+  ]
+}
